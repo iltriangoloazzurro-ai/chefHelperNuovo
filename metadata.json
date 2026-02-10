@@ -1,0 +1,7 @@
+{
+  "name": "ChefHelper HACCP",
+  "description": "Sistema professionale per la gestione HACCP: etichettatura preparazioni, registro temperature frigoriferi con firma digitale e reportistica PDF mensile sincronizzata con Google Sheets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
